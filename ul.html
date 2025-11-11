@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UL Category - Detailed Comparison</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+        .loading-info {
+            text-align: center;
+            padding: 15px;
+            background: #fff3cd;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            color: #856404;
+        }
+        .nav-links {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+        }
+        .nav-links a {
+            margin: 0 10px;
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        .nav-links a:hover {
+            background: #2980b9;
+        }
+        .category-section {
+            margin: 40px 0;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .category-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3498db;
+        }
+        .stats-table {
+            width: 100%;
+            margin-bottom: 30px;
+            border-collapse: collapse;
+            background: #f8f9fa;
+        }
+        .stats-table th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .stats-table td {
+            padding: 8px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        td {
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+        .sample-name {
+            background-color: #ecf0f1;
+            font-weight: bold;
+            text-align: left;
+            max-width: 200px;
+            word-wrap: break-word;
+            font-size: 12px;
+        }
+        .result-name {
+            white-space: pre-line;
+            line-height: 1.4;
+        }
+        img {
+            max-width: 200px;
+            height: auto;
+            border: 1px solid #bdc3c7;
+            border-radius: 4px;
+            background: #f8f9fa;
+            min-height: 50px;
+        }
+        img.lazy {
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        img.loaded {
+            opacity: 1;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e8f4f8;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>UL Category - Detailed Comparison</h1>
+    <div class="loading-info">
+        💡 Images are loaded lazily for better performance
+    </div>
+    
+    <div class="nav-links">
+        <a href="index.html">← Back to Index</a>
+        <a href="tgap.html">TGAP</a>
+        <a href="tcl.html">TCL</a>
+        <a href="ete.html">ETE</a>
+        <a href="flg.html">FLG</a>
+        <a href="ttgap.html">TTGAP</a>
+        <a href="dtgap.html">DTGAP</a>
+    </div>
+
+    <div class="category-section">
+        <h2>Statistical Metrics - UL Category</h2>
+        <table class="stats-table">
+            <thead>
+                <tr>
+                    <th>Result</th>
+                    <th>IoU</th>
+                    <th>Accuracy</th>
+                    <th>Precision</th>
+                    <th>Recall</th>
+                    <th>F1 Score</th>
+                    <th>SSIM</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class='result-name'><strong>centralized</strong></td>
+                    <td>0.4500</td>
+                    <td>0.8232</td>
+                    <td>0.6216</td>
+                    <td>0.6168</td>
+                    <td>0.6154</td>
+                    <td>0.6159</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>2 clients
+client1(TGAP, UL, TCL, ETE)
+client2(FLG, TTGAP, DTGAP)</strong></td>
+                    <td>0.4506</td>
+                    <td>0.8253</td>
+                    <td>0.6285</td>
+                    <td>0.6027</td>
+                    <td>0.6125</td>
+                    <td>0.6185</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>3 clients
+client1(TGAP, UL, TCL, ETE)
+client2(FLG, TTGAP, DTGAP)
+client3(TGAP, UL)</strong></td>
+                    <td>0.4270</td>
+                    <td>0.8183</td>
+                    <td>0.6141</td>
+                    <td>0.5699</td>
+                    <td>0.5889</td>
+                    <td>0.6162</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>3 clients
+client1(TGAP, UL, TCL)
+client2(ETE, FLG)
+client3(TTGAP, DTGAP)</strong></td>
+                    <td>0.4502</td>
+                    <td>0.8237</td>
+                    <td>0.6232</td>
+                    <td>0.6067</td>
+                    <td>0.6124</td>
+                    <td>0.6178</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>2 clients
+client1(TGAP, TTGAP, DTGAP)
+client2(UL, TCL, ETE, FLG)</strong></td>
+                    <td>0.4396</td>
+                    <td>0.7938</td>
+                    <td>0.5609</td>
+                    <td>0.6815</td>
+                    <td>0.6061</td>
+                    <td>0.5880</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>TGAP_2_clients</strong></td>
+                    <td>0.3195</td>
+                    <td>0.7446</td>
+                    <td>0.4742</td>
+                    <td>0.5213</td>
+                    <td>0.4798</td>
+                    <td>0.5560</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="category-section">
+        <h2>Image Comparison (10 samples)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sample Name</th>
+                    <th>real_A</th>
+                    <th>real_B</th>
+                    <th class='result-name'>centralized</th>
+                    <th class='result-name'>2 clients
+client1(TGAP, UL, TCL, ETE)
+client2(FLG, TTGAP, DTGAP)</th>
+                    <th class='result-name'>3 clients
+client1(TGAP, UL, TCL, ETE)
+client2(FLG, TTGAP, DTGAP)
+client3(TGAP, UL)</th>
+                    <th class='result-name'>3 clients
+client1(TGAP, UL, TCL)
+client2(ETE, FLG)
+client3(TTGAP, DTGAP)</th>
+                    <th class='result-name'>2 clients
+client1(TGAP, TTGAP, DTGAP)
+client2(UL, TCL, ETE, FLG)</th>
+                    <th class='result-name'>TGAP_2_clients</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="sample-name">UL_1067_W=0.4_G=0.3_expo=21_focus=0.2</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_1067_W=0.4_G=0.3_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_1072_W=0.2_G=0.4_expo=21_focus=0.2</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_1072_W=0.2_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_1073_W=0.25_G=0.4_expo=21_focus=0.2</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_1073_W=0.25_G=0.4_expo=21_focus=0.2_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_1172_W=0.3_G=0.4_expo=21_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_1184_W=0.4_G=0.25_expo=22_focus=-0.1_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_189_W=0.3_G=0.35_expo=18_focus=0.1</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_189_W=0.3_G=0.35_expo=18_focus=0.1_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_226_W=0.4_G=0.2_expo=18_focus=0.2</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_226_W=0.4_G=0.2_expo=18_focus=0.2_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_659_W=0.2_G=0.35_expo=20_focus=-0.05</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_659_W=0.2_G=0.35_expo=20_focus=-0.05_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_852_W=0.35_G=0.3_expo=20_focus=0.35</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_852_W=0.35_G=0.3_expo=20_focus=0.35_fake_B.png" alt="fake_B"></td>
+                </tr>
+                <tr>
+                    <td class="sample-name">UL_953_W=0.3_G=0.35_expo=21_focus=0.5</td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_real_A.png" alt="real_A"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_real_B.png" alt="real_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_centralized/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_123_45_67/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_167_2345/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/UL_953_W=0.3_G=0.35_expo=21_focus=0.5_fake_B.png" alt="fake_B"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        // Lazy loading implementation
+        document.addEventListener('DOMContentLoaded', function() {
+            const lazyImages = document.querySelectorAll('img.lazy');
+            
+            // Implement lazy loading using Intersection Observer API
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        const src = img.getAttribute('data-src');
+                        
+                        if (src) {
+                            img.src = src;
+                            img.onload = () => {
+                                img.classList.add('loaded');
+                            };
+                            img.removeAttribute('data-src');
+                        }
+                        
+                        observer.unobserve(img);
+                    }
+                });
+            }, {
+                // Start loading 200px in advance
+                rootMargin: '200px 0px',
+                threshold: 0.01
+            });
+            
+            lazyImages.forEach(img => {
+                imageObserver.observe(img);
+            });
+            
+            console.log(`Lazy loading initialized, ${lazyImages.length} images in total`);
+        });
+    </script>
+
+</body>
+</html>
