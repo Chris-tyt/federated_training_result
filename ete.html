@@ -138,7 +138,7 @@
 <body>
     <h1>ETE Category - Detailed Comparison</h1>
     <div class="loading-info">
-        💡 Images are loaded lazily for better performance
+        💡 Images use lazy loading technique for better performance
     </div>
     
     <div class="nav-links">
@@ -188,18 +188,6 @@ client2(FLG, TTGAP, DTGAP)</strong></td>
                 </tr>
                 <tr>
                     <td class='result-name'><strong>3 clients
-client1(TGAP, UL, TCL, ETE)
-client2(FLG, TTGAP, DTGAP)
-client3(TGAP, UL)</strong></td>
-                    <td>0.3884</td>
-                    <td>0.8367</td>
-                    <td>0.8628</td>
-                    <td>0.4279</td>
-                    <td>0.5323</td>
-                    <td>0.7550</td>
-                </tr>
-                <tr>
-                    <td class='result-name'><strong>3 clients
 client1(TGAP, UL, TCL)
 client2(ETE, FLG)
 client3(TTGAP, DTGAP)</strong></td>
@@ -211,6 +199,19 @@ client3(TTGAP, DTGAP)</strong></td>
                     <td>0.7404</td>
                 </tr>
                 <tr>
+                    <td class='result-name'><strong>4 clients
+client1(TGAP, UL)
+client2(TCL, ETE)
+client3(FLG, TTGAP)
+client4(DTGAP)</strong></td>
+                    <td>0.3672</td>
+                    <td>0.8309</td>
+                    <td>0.8027</td>
+                    <td>0.4232</td>
+                    <td>0.5144</td>
+                    <td>0.7449</td>
+                </tr>
+                <tr>
                     <td class='result-name'><strong>2 clients
 client1(TGAP, TTGAP, DTGAP)
 client2(UL, TCL, ETE, FLG)</strong></td>
@@ -220,6 +221,42 @@ client2(UL, TCL, ETE, FLG)</strong></td>
                     <td>0.4312</td>
                     <td>0.5248</td>
                     <td>0.7492</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>2clients_average</strong></td>
+                    <td>0.6681</td>
+                    <td>0.9826</td>
+                    <td>0.7874</td>
+                    <td>0.8056</td>
+                    <td>0.7953</td>
+                    <td>0.9522</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>2clients_split_2000round</strong></td>
+                    <td>0.3884</td>
+                    <td>0.8367</td>
+                    <td>0.8628</td>
+                    <td>0.4279</td>
+                    <td>0.5323</td>
+                    <td>0.7550</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>3clients_average</strong></td>
+                    <td>0.6380</td>
+                    <td>0.9800</td>
+                    <td>0.7413</td>
+                    <td>0.8134</td>
+                    <td>0.7734</td>
+                    <td>0.9483</td>
+                </tr>
+                <tr>
+                    <td class='result-name'><strong>4clients_average</strong></td>
+                    <td>0.6870</td>
+                    <td>0.9837</td>
+                    <td>0.8021</td>
+                    <td>0.8177</td>
+                    <td>0.8087</td>
+                    <td>0.9542</td>
                 </tr>
                 <tr>
                     <td class='result-name'><strong>TGAP_2_clients</strong></td>
@@ -247,16 +284,21 @@ client2(UL, TCL, ETE, FLG)</strong></td>
 client1(TGAP, UL, TCL, ETE)
 client2(FLG, TTGAP, DTGAP)</th>
                     <th class='result-name'>3 clients
-client1(TGAP, UL, TCL, ETE)
-client2(FLG, TTGAP, DTGAP)
-client3(TGAP, UL)</th>
-                    <th class='result-name'>3 clients
 client1(TGAP, UL, TCL)
 client2(ETE, FLG)
 client3(TTGAP, DTGAP)</th>
+                    <th class='result-name'>4 clients
+client1(TGAP, UL)
+client2(TCL, ETE)
+client3(FLG, TTGAP)
+client4(DTGAP)</th>
                     <th class='result-name'>2 clients
 client1(TGAP, TTGAP, DTGAP)
 client2(UL, TCL, ETE, FLG)</th>
+                    <th class='result-name'>2clients_average</th>
+                    <th class='result-name'>2clients_split_2000round</th>
+                    <th class='result-name'>3clients_average</th>
+                    <th class='result-name'>4clients_average</th>
                     <th class='result-name'>TGAP_2_clients</th>
                 </tr>
             </thead>
@@ -267,9 +309,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_1010_W=0.3_G=0.35_expo=21_focus=0.3_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -278,9 +324,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_1236_W=0.4_G=0.2_expo=22_focus=0.3_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -289,9 +339,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_1252_W=0.3_G=0.2_expo=22_focus=0.1_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -300,9 +354,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_157_W=0.35_G=0.25_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -311,9 +369,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_161_W=0.4_G=0.3_expo=18_focus=0.35_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -322,9 +384,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_28_W=0.25_G=0.2_expo=17_focus=0.25_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -333,9 +399,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_420_W=0.35_G=0.4_expo=19_focus=0.3_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -344,9 +414,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_561_W=0.35_G=0.25_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -355,9 +429,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_566_W=0.4_G=0.3_expo=19_focus=0.0_fake_B.png" alt="fake_B"></td>
                 </tr>
                 <tr>
@@ -366,9 +444,13 @@ client2(UL, TCL, ETE, FLG)</th>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_real_B.png" alt="real_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_centralized/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_1234_567/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
-                    <td><img class="lazy" data-src="asset/images/test_1234_567_1020/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_123_45_67/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_12_34_56_7/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_167_2345/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_average/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_2clients_split_2000round/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_3clients_average/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
+                    <td><img class="lazy" data-src="asset/images/test_4clients_average/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
                     <td><img class="lazy" data-src="asset/images/test_TGAP_2_clients/ETE_746_W=0.3_G=0.3_expo=20_focus=0.2_fake_B.png" alt="fake_B"></td>
                 </tr>
             </tbody>
